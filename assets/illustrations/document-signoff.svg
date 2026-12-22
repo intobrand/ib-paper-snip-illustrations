@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Document signoff layered cream contract sheet with ink signature, olive wax seal, and coral fountain pen nib">
+  <!-- Periwinkle Sky backing card tilted slightly left -->
+  <path d="M40.0 40.0 L162.0 30.0 L176.0 194.0 L54.0 204.0 Z" fill="#85A7E0"/>
+  <!-- Selective subtle stitch ticks on left exposed edge of backing card -->
+  <path d="M47.0 64.0 L51.0 63.5 M49.0 82.0 L53.0 81.5 M51.0 100.0 L55.0 99.5" fill="none" stroke="#F8F2E4" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Clean Paper Cream contract sheet tilted slightly right -->
+  <path d="M56.0 42.0 L178.0 46.0 L172.0 198.0 L50.0 194.0 Z" fill="#F8F2E4"/>
+  <!-- Tidy Espresso header rule & contract text lines -->
+  <path d="M74.0 66.0 L124.0 67.6" fill="none" stroke="#F05A36" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M73.5 85.0 L156.0 87.6 M73.0 101.0 L148.0 103.4 M72.5 117.0 L134.0 119.0" fill="none" stroke="#2A2321" stroke-width="2.1" stroke-linecap="round"/>
+  <!-- Signature baseline & graceful Espresso ink signature flourish -->
+  <path d="M98.0 156.0 L160.0 158.0" fill="none" stroke="#2A2321" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <path d="M101.0 150.0 C106.0 135.0 113.0 135.0 114.0 148.0 C115.0 154.0 121.0 140.0 126.0 142.0 C130.0 144.0 129.0 151.0 134.0 149.0 C140.0 147.0 146.0 146.0 154.0 145.0" fill="none" stroke="#2A2321" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Olive Moss ribbon tails tucked behind wax seal -->
+  <path d="M62.0 182.0 L54.0 210.0 L67.0 202.0 L76.0 211.0 L78.0 184.0 Z" fill="#97A940"/>
+  <!-- Crisp Olive Moss scalloped wax-seal stamp at bottom-left -->
+  <path d="M71.0 145.0 L77.0 148.0 L83.5 147.5 L87.0 153.0 L93.5 155.5 L94.0 162.0 L98.0 167.5 L95.0 173.5 L96.0 180.0 L90.5 184.0 L88.0 190.0 L81.5 190.5 L76.0 195.0 L70.0 192.0 L63.5 192.5 L60.0 187.0 L53.5 184.5 L53.0 178.0 L49.0 172.5 L52.0 166.5 L51.0 160.0 L56.5 156.0 L59.0 150.0 L65.5 149.5 Z" fill="#97A940"/>
+  <!-- Inner cream diamond check badge on seal -->
+  <path d="M73.5 158.0 L84.5 169.5 L73.5 181.0 L62.5 169.5 Z" fill="#F8F2E4"/>
+  <!-- Bold Poppy Coral fountain-pen nib resting cleanly across bottom-right -->
+  <!-- Honey Caramel grip collar -->
+  <path d="M188.0 120.0 L212.0 134.0 L203.0 149.0 L179.0 135.0 Z" fill="#DF9A42"/>
+  <!-- Poppy Coral faceted nib blade -->
+  <path d="M179.0 135.0 L203.0 149.0 L195.0 176.0 L152.0 202.0 L159.0 155.0 Z" fill="#F05A36"/>
+  <!-- Crisp center slit line & Paper Cream breather hole -->
+  <path d="M153.2 200.8 L175.8 167.8" fill="none" stroke="#2A2321" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M180.2 167.2 L178.4 170.2 L174.8 170.6 L172.4 167.8 L173.4 164.2 L177.0 163.0 L179.8 164.8 Z" fill="#F8F2E4"/>
+</svg>

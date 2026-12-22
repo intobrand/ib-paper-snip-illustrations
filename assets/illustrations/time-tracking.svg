@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Time tracking vintage tabletop stopwatch with coral body, buttercup crown, and cream clock face">
+  <!-- Sturdy Honey Caramel tabletop feet -->
+  <path d="M74.0 183.0 L88.0 186.0 L77.0 208.0 L62.0 203.0 Z" fill="#DF9A42"/>
+  <path d="M166.0 183.0 L152.0 186.0 L163.0 208.0 L178.0 203.0 Z" fill="#DF9A42"/>
+  <!-- Top crown stem & Buttercup Sun crown button -->
+  <path d="M111.0 46.0 L129.0 46.0 L130.0 64.0 L110.0 64.0 Z" fill="#2A2321"/>
+  <path d="M98.0 34.0 L142.0 32.0 L144.0 48.0 L96.0 50.0 Z" fill="#FCD74B"/>
+  <!-- Upper-right side pusher stem & Buttercup Sun cap -->
+  <path d="M162.0 74.0 L172.0 63.0 L182.0 72.0 L172.0 83.0 Z" fill="#2A2321"/>
+  <path d="M168.0 54.0 L189.0 73.0 L181.0 81.0 L160.0 62.0 Z" fill="#FCD74B"/>
+  <!-- Poppy Coral faceted circular body (16 hand-snipped segments) -->
+  <path d="M120.0 59.0 L147.0 63.0 L170.0 77.0 L185.0 99.0 L190.0 126.0 L185.0 153.0 L170.0 175.0 L147.0 190.0 L120.0 195.0 L93.0 190.0 L70.0 175.0 L55.0 153.0 L50.0 126.0 L55.0 99.0 L70.0 77.0 L93.0 63.0 Z" fill="#F05A36"/>
+  <!-- Selective interior craft: subtle Cream stitch ticks on lower-left bezel -->
+  <path d="M64.0 144.0 L69.0 153.0 M76.0 164.0 L84.0 171.0 M94.0 177.0 L103.0 181.0" fill="none" stroke="#F8F2E4" stroke-width="2.0" stroke-linecap="round"/>
+  <!-- Clean Paper Cream faceted circular clock face -->
+  <path d="M120.0 74.0 L141.0 78.0 L158.0 89.0 L169.0 106.0 L173.0 126.0 L169.0 147.0 L158.0 164.0 L141.0 175.0 L120.0 179.0 L99.0 175.0 L82.0 164.0 L71.0 147.0 L67.0 126.0 L71.0 106.0 L82.0 89.0 L99.0 78.0 Z" fill="#F8F2E4"/>
+  <!-- Crisp Espresso Ink 12 / 3 / 6 / 9 ticks -->
+  <path d="M120.0 82.0 L120.0 93.0 M165.0 126.0 L154.0 126.0 M120.0 171.0 L120.0 160.0 M75.0 126.0 L86.0 126.0" fill="none" stroke="#2A2321" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Angled clock hands -->
+  <path d="M120.0 126.0 L120.0 98.0" fill="none" stroke="#2A2321" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M120.0 126.0 L146.0 112.0" fill="none" stroke="#2A2321" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Center rivet pin -->
+  <path d="M125.6 126.0 L123.8 130.2 L119.4 131.6 L115.2 129.4 L114.2 125.0 L116.8 121.2 L121.2 120.4 L124.6 122.8 Z" fill="#F05A36"/>
+  <path d="M122.0 126.0 L120.8 128.0 L118.4 127.6 L118.0 125.2 L119.8 124.0 Z" fill="#F8F2E4"/>
+</svg>

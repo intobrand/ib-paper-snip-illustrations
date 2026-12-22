@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Hiring talent tactile cut-paper lanyard ID badge with geometric avatar">
+  <!-- Olive Moss top ribbon lanyard strap -->
+  <path d="M87.7 27.1 L108.7 26.3 L122.2 67.9 L105.2 68.5 Z" fill="#97A940"/>
+  <path d="M126.7 25.7 L147.7 25.0 L131.2 67.6 L114.2 68.2 Z" fill="#97A940"/>
+  <!-- Crisp Paper Cream stitch accent down one lanyard strap edge -->
+  <path d="M98.0 33.7 L101.3 41.6 M104.5 48.5 L107.8 56.4" fill="none" stroke="#F8F2E4" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Paper Cream horizontal ID badge card -->
+  <path d="M40.7 84.7 L196.5 76.3 L202.5 189.2 L46.7 197.6 Z" fill="#F8F2E4"/>
+  <!-- Punched slot inside card top -->
+  <path d="M103.9 89.5 L133.9 87.5 L134.2 96.5 L104.2 98.5 Z" fill="#2A2321"/>
+  <!-- Honey Caramel metal clip gripping cleanly through punched slot -->
+  <path d="M105.9 61.5 L129.9 60.6 L129.1 93.7 L109.1 94.4 Z" fill="#DF9A42"/>
+  <path d="M112.2 67.2 L124.1 66.8 L123.5 75.9 L113.5 76.2 Z" fill="#F8F2E4"/>
+  <!-- Periwinkle Sky bottom stripe framing the badge -->
+  <path d="M44.9 162.6 L200.7 154.2 L202.5 189.2 L46.7 197.6 Z" fill="#85A7E0"/>
+  <!-- Subtle Paper Cream stitched seam across top of bottom stripe -->
+  <path d="M55.8 173.3 L65.8 172.9 M75.8 172.1 L85.8 171.7 M95.8 170.9 L105.8 170.5 M115.7 169.7 L125.7 169.3 M135.7 168.5 L145.7 168.1 M155.7 167.3 L165.7 166.9 M175.6 166.1 L185.6 165.7" fill="none" stroke="#F8F2E4" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Simple clean geometric Poppy Coral avatar silhouette (ZERO facial features) -->
+  <path d="M61.4 161.1 L66.6 137.9 L80.4 132.4 L95.4 132.9 L106.7 139.5 L110.3 158.4 Z" fill="#F05A36"/>
+  <path d="M73.6 109.6 L84.5 105.2 L95.6 109.8 L98.0 121.8 L91.4 131.0 L79.4 131.4 L72.1 122.7 Z" fill="#F05A36"/>
+  <!-- 3 tidy Espresso bio lines on the right -->
+  <path d="M123.9 116.9 L178.8 113.9" fill="none" stroke="#2A2321" stroke-width="3.0" stroke-linecap="round"/>
+  <path d="M124.4 130.9 L168.3 128.3" fill="none" stroke="#2A2321" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M124.8 143.8 L174.8 141.1" fill="none" stroke="#2A2321" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Small Buttercup Sun dot accent in bottom band -->
+  <path d="M187.5 179.6 L185.5 182.3 L182.3 182.0 L180.4 179.4 L181.8 175.9 L185.0 175.3 L187.4 177.4 Z" fill="#FCD74B"/>
+</svg>

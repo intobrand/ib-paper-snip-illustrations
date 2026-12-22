@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Server uptime stacked teal and periwinkle rack blades crowned with an olive moss checkmark disc">
+  <!-- Grounded dark base feet under server tower -->
+  <path d="M55.0 198.0 L82.0 197.0 L81.0 211.0 L57.0 212.0 Z" fill="#2A2321"/>
+  <path d="M134.0 195.0 L161.0 194.0 L160.0 208.0 L136.0 209.0 Z" fill="#2A2321"/>
+  <!-- Dark backing chassis slightly recessed behind stacked rack blades -->
+  <path d="M51.0 49.0 L163.0 46.0 L168.0 199.0 L54.0 202.0 Z" fill="#2A2321"/>
+  <!-- Blade 1 (top): Botanical Teal -->
+  <path d="M44.0 47.0 L166.0 43.0 L168.0 78.0 L46.0 82.0 Z" fill="#1E8C6E"/>
+  <path d="M55.0 56.0 L121.0 54.0 L122.0 71.0 L56.0 73.0 Z" fill="#F8F2E4"/>
+  <!-- Blade 2: Periwinkle Sky -->
+  <path d="M46.0 85.0 L168.0 82.0 L170.0 117.0 L48.0 120.0 Z" fill="#85A7E0"/>
+  <path d="M57.0 94.0 L123.0 92.0 L124.0 109.0 L58.0 111.0 Z" fill="#F8F2E4"/>
+  <!-- Blade 3: Botanical Teal -->
+  <path d="M47.0 123.0 L170.0 120.0 L171.0 155.0 L49.0 158.0 Z" fill="#1E8C6E"/>
+  <path d="M58.0 132.0 L124.0 130.0 L125.0 147.0 L59.0 149.0 Z" fill="#F8F2E4"/>
+  <!-- Blade 4 (bottom): Periwinkle Sky -->
+  <path d="M49.0 161.0 L171.0 158.0 L173.0 193.0 L51.0 196.0 Z" fill="#85A7E0"/>
+  <path d="M60.0 170.0 L126.0 168.0 L127.0 185.0 L61.0 187.0 Z" fill="#F8F2E4"/>
+  <!-- Selective vent ticks inside Blade 2 and Blade 4 cream faceplates only -->
+  <path d="M66.0 102.5 L80.0 102.0 M89.0 101.7 L103.0 101.2" fill="none" stroke="#2A2321" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M69.0 178.5 L83.0 178.0 M92.0 177.7 L106.0 177.2" fill="none" stroke="#2A2321" stroke-width="2.0" stroke-linecap="round"/>
+  <!-- Spaced indicator dots on right side of each blade -->
+  <path d="M142.4 103.4 L139.2 104.8 L136.0 104.0 L134.8 100.8 L136.7 97.9 L140.0 97.4 L142.3 99.8 Z" fill="#FCD74B"/>
+  <path d="M158.3 102.9 L155.1 104.3 L151.9 103.5 L150.7 100.3 L152.6 97.4 L155.9 96.9 L158.2 99.3 Z" fill="#F05A36"/>
+  <path d="M143.4 141.4 L140.2 142.8 L137.0 142.0 L135.8 138.8 L137.7 135.9 L141.0 135.4 L143.3 137.8 Z" fill="#FCD74B"/>
+  <path d="M159.3 140.9 L156.1 142.3 L152.9 141.5 L151.7 138.3 L153.6 135.4 L156.9 134.9 L159.2 137.3 Z" fill="#97A940"/>
+  <path d="M145.4 179.4 L142.2 180.8 L139.0 180.0 L137.8 176.8 L139.7 173.9 L143.0 173.4 L145.3 175.8 Z" fill="#FCD74B"/>
+  <path d="M161.3 178.9 L158.1 180.3 L154.9 179.5 L153.7 176.3 L155.6 173.4 L158.9 172.9 L161.2 175.3 Z" fill="#F05A36"/>
+  <!-- Overlapping faceted Olive Moss checkmark disc crowning top-right corner -->
+  <path d="M174.0 34.0 L191.0 38.0 L204.0 52.0 L205.0 72.0 L195.0 87.0 L177.0 95.0 L158.0 90.0 L146.0 76.0 L144.0 56.0 L156.0 41.0 Z" fill="#97A940"/>
+  <!-- Bold unbroken Paper Cream checkmark inside disc -->
+  <path d="M160.0 64.0 L171.0 75.0 L191.0 53.0" fill="none" stroke="#F8F2E4" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

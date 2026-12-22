@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Shared workspace architect desk lamp casting buttercup beam onto open cream notebook">
+  <!-- Buttercup Sun cut-paper trapezoid light beam behind shade, illuminating open notebook -->
+  <path d="M114.0 87.0 L158.0 74.0 L208.0 173.0 L102.0 173.0 Z" fill="#FCD74B"/>
+  <!-- Open desk notebook backing cover (Periwinkle Sky) -->
+  <path d="M98.0 174.0 L156.0 164.0 L214.0 174.0 L210.0 198.0 L155.0 206.0 L94.0 196.0 Z" fill="#85A7E0"/>
+  <!-- Open Paper Cream left page (calm) -->
+  <path d="M102.0 170.0 L156.0 162.0 L155.0 194.0 L100.0 186.0 Z" fill="#F8F2E4"/>
+  <!-- Open Paper Cream right page -->
+  <path d="M156.0 162.0 L209.0 170.0 L206.0 188.0 L155.0 194.0 Z" fill="#F8F2E4"/>
+  <!-- Notebook spine fold line & minimal tidy text lines on right page -->
+  <path d="M156.0 162.0 L155.0 194.0" fill="none" stroke="#2A2321" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M165.0 172.0 L198.0 176.5 M164.5 180.5 L191.0 184.0" fill="none" stroke="#2A2321" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Honey Caramel articulated lamp arm (lower + upper segments) -->
+  <path d="M49.0 178.0 L40.0 112.0 L53.0 109.0 L62.0 176.0 Z" fill="#DF9A42"/>
+  <path d="M43.0 107.0 L107.0 52.0 L116.0 62.0 L52.0 117.0 Z" fill="#DF9A42"/>
+  <!-- Arm elbow & top pivot rivets -->
+  <path d="M51.2 112.0 L49.0 116.2 L44.4 116.8 L41.5 113.2 L42.8 108.6 L47.2 106.8 L50.8 108.9 Z" fill="#2A2321"/>
+  <path d="M47.6 112.0 L46.8 113.4 L45.2 113.2 L44.8 111.6 L46.0 110.4 L47.4 111.0 Z" fill="#F8F2E4"/>
+  <!-- Botanical Teal sturdy lamp base -->
+  <path d="M26.0 196.0 L36.0 173.0 L77.0 171.0 L87.0 194.0 L82.0 202.0 L30.0 204.0 Z" fill="#1E8C6E"/>
+  <!-- Subtle interior craft: 3 spaced Paper Cream dots on lamp base -->
+  <path d="M44.2 187.5 L42.6 189.6 L40.0 189.2 L39.2 186.6 L40.8 184.6 L43.4 185.0 Z" fill="#F8F2E4"/>
+  <path d="M59.2 186.8 L57.6 188.9 L55.0 188.5 L54.2 185.9 L55.8 183.9 L58.4 184.3 Z" fill="#F8F2E4"/>
+  <path d="M74.2 186.0 L72.6 188.1 L70.0 187.7 L69.2 185.1 L70.8 183.1 L73.4 183.5 Z" fill="#F8F2E4"/>
+  <!-- Poppy Coral cone shade & Espresso neck cap -->
+  <path d="M104.0 48.0 L122.0 42.0 L130.0 59.0 L111.0 65.0 Z" fill="#2A2321"/>
+  <path d="M108.0 59.0 L131.0 51.0 L164.0 74.0 L108.0 91.0 Z" fill="#F05A36"/>
+  <!-- Subtle cream stitch trim near lamp shade rim -->
+  <path d="M114.0 82.0 L153.0 70.0" fill="none" stroke="#F8F2E4" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="4 6"/>
+</svg>

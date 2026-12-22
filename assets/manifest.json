@@ -1,0 +1,461 @@
+{
+  "name": "ib-paper-snip-illustrations",
+  "display_name": "Paper Snip Illustrations",
+  "version": "1.4.0",
+  "total_illustrations": 50,
+  "canvas": "240x240",
+  "polarity": "light",
+  "illustrations": [
+    {
+      "slug": "ai-chat-prompt",
+      "title": "AI Chat Prompt",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-chat-prompt.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-code-assistant",
+      "title": "AI Code Assistant",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-code-assistant.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-document-summary",
+      "title": "AI Document Summary",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-document-summary.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-image-canvas",
+      "title": "AI Image Canvas",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-image-canvas.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-knowledge-base",
+      "title": "AI Knowledge Base",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-knowledge-base.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-model-tuning",
+      "title": "AI Model Tuning",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-model-tuning.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-spark-engine",
+      "title": "AI Spark Engine",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-spark-engine.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "ai-voice-studio",
+      "title": "AI Voice Studio",
+      "category": "AI Tools & Agents",
+      "file": "assets/illustrations/ai-voice-studio.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "analytics-growth",
+      "title": "Analytics Growth",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/analytics-growth.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "api-integration",
+      "title": "API Integration",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/api-integration.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "brand-campaign",
+      "title": "Brand Campaign",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/brand-campaign.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "budget-ledger",
+      "title": "Budget Ledger",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/budget-ledger.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "bug-fix-patch",
+      "title": "Bug Fix Patch",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/bug-fix-patch.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "cloud-sync",
+      "title": "Cloud Sync",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/cloud-sync.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "coffee-break",
+      "title": "Coffee Break",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/coffee-break.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "customer-loyalty",
+      "title": "Customer Loyalty",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/customer-loyalty.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "dashboard-metrics",
+      "title": "Dashboard Metrics",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/dashboard-metrics.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "database-cluster",
+      "title": "Database Cluster",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/database-cluster.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "desk-succulent",
+      "title": "Desk Succulent",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/desk-succulent.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "document-signoff",
+      "title": "Document Signoff",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/document-signoff.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "empty-inbox",
+      "title": "Empty Inbox",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/empty-inbox.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "feedback-rating",
+      "title": "Feedback Rating",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/feedback-rating.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "file-export",
+      "title": "File Export",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/file-export.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "global-expansion",
+      "title": "Global Expansion",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/global-expansion.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "hiring-talent",
+      "title": "Hiring Talent",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/hiring-talent.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "idea-brainstorm",
+      "title": "Idea Brainstorm",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/idea-brainstorm.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "inbox-archive",
+      "title": "Inbox Archive",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/inbox-archive.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "invoice-billing",
+      "title": "Invoice Billing",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/invoice-billing.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "meeting-notes",
+      "title": "Meeting Notes",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/meeting-notes.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "milestone-trophy",
+      "title": "Milestone Trophy",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/milestone-trophy.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "mobile-app-preview",
+      "title": "Mobile App Preview",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/mobile-app-preview.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "newsletter-digest",
+      "title": "Newsletter Digest",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/newsletter-digest.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "notification-signal",
+      "title": "Notification Signal",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/notification-signal.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "onboarding-launch",
+      "title": "Onboarding Launch",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/onboarding-launch.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "potted-wildflower",
+      "title": "Potted Wildflower",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/potted-wildflower.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "quick-search",
+      "title": "Quick Search",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/quick-search.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "revenue-target",
+      "title": "Revenue Target",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/revenue-target.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "sales-funnel",
+      "title": "Sales Funnel",
+      "category": "Company Growth & Marketing",
+      "file": "assets/illustrations/sales-funnel.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "schedule-planner",
+      "title": "Schedule Planner",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/schedule-planner.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "security-vault",
+      "title": "Security Vault",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/security-vault.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "server-uptime",
+      "title": "Server Uptime",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/server-uptime.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "shared-workspace",
+      "title": "Shared Workspace",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/shared-workspace.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "strategy-roadmap",
+      "title": "Strategy Roadmap",
+      "category": "Finance, Ops & Workspace Objects",
+      "file": "assets/illustrations/strategy-roadmap.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "system-verified",
+      "title": "System Verified",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/system-verified.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "team-huddle",
+      "title": "Team Huddle",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/team-huddle.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "team-kanban",
+      "title": "Team Kanban",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/team-kanban.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "template-library",
+      "title": "Template Library",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/template-library.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "time-tracking",
+      "title": "Time Tracking",
+      "category": "Daily Office & Collaboration",
+      "file": "assets/illustrations/time-tracking.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "version-history",
+      "title": "Version History",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/version-history.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    },
+    {
+      "slug": "workflow-automation",
+      "title": "Workflow Automation",
+      "category": "SaaS & Engineering",
+      "file": "assets/illustrations/workflow-automation.svg",
+      "canvas": "240x240",
+      "polarity": "light",
+      "format": "svg"
+    }
+  ],
+  "variant_mode": "fixed"
+}

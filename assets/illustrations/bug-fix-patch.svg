@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Bug fix patch crossed periwinkle wrench and stitched honey caramel adhesive bandage">
+  <!-- Clean solid Periwinkle Sky wrench running bottom-left to top-right (back diagonal) -->
+  <path d="M40.0 181.0 L42.0 166.0 L55.0 155.0 L132.0 82.0 L131.0 64.0 L140.0 46.0 L158.0 34.0 L179.0 34.0 L191.0 41.0 L171.0 62.0 L172.0 73.0 L183.0 74.0 L203.0 54.0 L208.0 68.0 L201.0 88.0 L184.0 99.0 L163.0 99.0 L86.0 174.0 L74.0 192.0 L58.0 197.0 L44.0 192.0 Z" fill="#85A7E0"/>
+  <!-- Paper Cream hang-hole cutout in wrench handle -->
+  <path d="M62.0 171.0 L67.0 175.0 L66.0 181.0 L60.0 184.0 L55.0 180.0 L56.0 173.0 Z" fill="#F8F2E4"/>
+  <!-- Honey Caramel stitched adhesive bandage patch running top-left to bottom-right (front diagonal) -->
+  <path d="M46.0 66.0 L68.0 46.0 L83.0 47.0 L195.0 159.0 L196.0 175.0 L175.0 195.0 L159.0 194.0 L47.0 82.0 Z" fill="#DF9A42"/>
+  <!-- Center Paper Cream gauze pad -->
+  <path d="M97.0 86.0 L113.0 87.0 L154.0 128.0 L153.0 145.0 L137.0 156.0 L122.0 154.0 L83.0 115.0 L84.0 99.0 Z" fill="#F8F2E4"/>
+  <!-- Stitched Espresso Ink seams framing the gauze pad -->
+  <path d="M96.0 87.0 L85.0 98.0 M112.0 88.0 L103.0 97.0 M153.0 129.0 L144.0 138.0 M152.0 144.0 L140.0 155.0" fill="none" stroke="#2A2321" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Selective polka-dot perforations on the bandage center pad only -->
+  <path d="M111.4 106.1 L109.1 107.2 L106.8 106.5 L106.1 104.2 L107.6 102.3 L110.0 102.0 L111.5 103.9 Z" fill="#2A2321"/>
+  <path d="M126.4 114.2 L124.1 115.3 L121.8 114.6 L121.1 112.3 L122.6 110.4 L125.0 110.1 L126.5 112.0 Z" fill="#2A2321"/>
+  <path d="M108.5 123.5 L106.2 124.6 L103.9 123.9 L103.2 121.6 L104.7 119.7 L107.1 119.4 L108.6 121.3 Z" fill="#2A2321"/>
+  <path d="M123.6 131.7 L121.3 132.8 L119.0 132.1 L118.3 129.8 L119.8 127.9 L122.2 127.6 L123.7 129.5 Z" fill="#2A2321"/>
+  <path d="M138.2 135.5 L135.9 136.6 L133.6 135.9 L132.9 133.6 L134.4 131.7 L136.8 131.4 L138.3 133.3 Z" fill="#2A2321"/>
+  <!-- Minimal crisp end stitch marks on bandage tabs -->
+  <path d="M62.0 66.0 L71.0 58.0 M169.0 179.0 L178.0 170.0" fill="none" stroke="#F8F2E4" stroke-width="2.0" stroke-linecap="round"/>
+</svg>

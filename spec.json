@@ -1,0 +1,49 @@
+{
+  "name": "ib-paper-snip-illustrations",
+  "display_name": "Paper Snip Illustrations",
+  "version": "1.4.0",
+  "medium": "pure-vector-svg",
+  "canvas": {
+    "width": 240,
+    "height": 240,
+    "safe_inset": 20,
+    "background_mode": "transparent"
+  },
+  "style": {
+    "audit_mode": "flat-editorial",
+    "polarities": [
+      "light"
+    ],
+    "primary_polarity": "light",
+    "forbid_arc_commands": true,
+    "forbid_filters": true,
+    "forbid_meaningless_clutter": true,
+    "require_unified_assembly": true,
+    "require_interior_doodle_craft": true,
+    "require_density_contrast": true,
+    "min_clean_breathing_ratio": 0.4,
+    "forbid_forced_faces": true,
+    "exclude_animal_subjects": true,
+    "require_unbroken_layering": true,
+    "require_honest_object_proportions": true,
+    "max_primitives": 160
+  },
+  "palette": {
+    "poppy_coral": "#F05A36",
+    "buttercup_sun": "#FCD74B",
+    "honey_caramel": "#DF9A42",
+    "periwinkle_sky": "#85A7E0",
+    "botanical_teal": "#1E8C6E",
+    "olive_moss": "#97A940",
+    "peony_pink": "#F59AB3",
+    "paper_cream": "#F8F2E4",
+    "espresso_ink": "#2A2321"
+  },
+  "surfaces": {
+    "light": {
+      "bg": "#FFFFFF",
+      "warm_paper": "#FAF6EE",
+      "label": "#2A2321"
+    }
+  }
+}

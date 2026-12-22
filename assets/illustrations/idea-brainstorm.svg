@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Idea brainstorm faceted buttercup lightbulb with glow strips">
+  <!-- 3 purposeful radial glow strips around upper crown (notification-signal rhythm) -->
+  <path d="M42.0 68.0 L66.0 82.0 L59.0 98.0 L33.0 84.0 Z" fill="#97A940"/>
+  <path d="M112.0 24.0 L130.0 25.0 L127.0 51.0 L110.0 51.0 Z" fill="#F05A36"/>
+  <path d="M176.0 81.0 L201.0 66.0 L209.0 82.0 L184.0 96.0 Z" fill="#85A7E0"/>
+  <path d="M43.0 80.0 L57.0 88.0 M120.0 31.0 L120.0 45.0 M184.0 86.0 L199.0 77.0" fill="none" stroke="#F8F2E4" stroke-width="2.0" stroke-linecap="round"/>
+  <!-- Classic faceted Buttercup Sun lightbulb body (ZERO face) -->
+  <path d="M101.0 155.0 L93.0 137.0 L79.0 121.0 L75.0 101.0 L81.0 80.0 L97.0 65.0 L120.0 60.0 L143.0 65.0 L159.0 80.0 L165.0 101.0 L161.0 121.0 L147.0 137.0 L139.0 155.0 Z" fill="#FCD74B"/>
+  <!-- Subtle upper-left scissor-cut Paper Cream glare highlight facet -->
+  <path d="M88.0 92.0 L96.0 78.0 L108.0 72.0 L103.0 85.0 L95.0 96.0 Z" fill="#F8F2E4"/>
+  <!-- Inner Paper Cream filament loop backing & Espresso filament wires -->
+  <path d="M111.0 154.0 L107.0 118.0 M129.0 154.0 L133.0 118.0" fill="none" stroke="#2A2321" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M107 118 L113 106 L120 120 L127 106 L133 118" fill="none" stroke="#F8F2E4" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 118 L113 106 L120 120 L127 106 L133 118" fill="none" stroke="#2A2321" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Honey Caramel & Espresso striped screw base -->
+  <path d="M98.0 155.0 L142.0 155.0 L138.0 196.0 L102.0 196.0 Z" fill="#DF9A42"/>
+  <path d="M99.0 162.0 L141.0 159.0 L140.0 166.0 L100.0 169.0 Z" fill="#2A2321"/>
+  <path d="M100.0 174.0 L140.0 171.0 L139.0 178.0 L101.0 181.0 Z" fill="#2A2321"/>
+  <path d="M101.0 186.0 L139.0 183.0 L138.0 190.0 L102.0 193.0 Z" fill="#2A2321"/>
+  <!-- Grounded bottom contact tip -->
+  <path d="M108.0 196.0 L132.0 196.0 L126.0 209.0 L114.0 209.0 Z" fill="#1E8C6E"/>
+</svg>

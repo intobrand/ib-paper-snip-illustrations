@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Desk succulent layered botanical rosette in peony pink ceramic pot">
+  <!-- Dark Espresso soil line seated inside pot rim -->
+  <path d="M76.0 128.0 L164.0 128.0 L159.0 142.0 L81.0 142.0 Z" fill="#2A2321"/>
+  <!-- Back outer rosette tier: broad Botanical Teal faceted leaves -->
+  <path d="M106.0 128.0 L74.0 118.0 L50.0 96.0 L62.0 74.0 L92.0 82.0 L112.0 108.0 Z" fill="#1E8C6E"/>
+  <path d="M134.0 128.0 L166.0 118.0 L190.0 96.0 L178.0 74.0 L148.0 82.0 L128.0 108.0 Z" fill="#1E8C6E"/>
+  <path d="M104.0 108.0 L108.0 66.0 L120.0 44.0 L132.0 66.0 L136.0 108.0 Z" fill="#1E8C6E"/>
+  <!-- Mid rosette tier: plump Olive Moss overlapping faceted leaves -->
+  <path d="M112.0 132.0 L80.0 128.0 L62.0 108.0 L74.0 92.0 L102.0 100.0 L118.0 122.0 Z" fill="#97A940"/>
+  <path d="M128.0 132.0 L160.0 128.0 L178.0 108.0 L166.0 92.0 L138.0 100.0 L122.0 122.0 Z" fill="#97A940"/>
+  <path d="M116.0 122.0 L88.0 96.0 L92.0 68.0 L110.0 74.0 L120.0 102.0 Z" fill="#97A940"/>
+  <path d="M124.0 122.0 L152.0 96.0 L148.0 68.0 L130.0 74.0 L120.0 102.0 Z" fill="#97A940"/>
+  <!-- Front inner rosette tier: upright Botanical Teal cupped leaves + central Olive Moss bud -->
+  <path d="M120.0 130.0 L96.0 126.0 L82.0 108.0 L94.0 93.0 L114.0 104.0 Z" fill="#1E8C6E"/>
+  <path d="M120.0 130.0 L144.0 126.0 L158.0 108.0 L146.0 93.0 L126.0 104.0 Z" fill="#1E8C6E"/>
+  <path d="M109.0 126.0 L110.0 96.0 L120.0 80.0 L130.0 96.0 L131.0 126.0 Z" fill="#97A940"/>
+  <!-- Subtle Paper Cream vein highlight ticks on 2 outer leaves only -->
+  <path d="M66.0 86.0 L82.0 98.0 M174.0 86.0 L158.0 98.0" fill="none" stroke="#F8F2E4" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Peony Pink ceramic pot body (tapered honest proportions) -->
+  <path d="M72.0 140.0 L168.0 140.0 L158.0 208.0 L82.0 208.0 Z" fill="#F59AB3"/>
+  <!-- Stitched Paper Cream middle stripe band (sibling to potted-wildflower) -->
+  <path d="M75.5 161.0 L164.5 161.0 L161.5 184.0 L78.5 184.0 Z" fill="#F8F2E4"/>
+  <!-- Crisp Espresso stitch ticks along the Paper Cream stripe -->
+  <path d="M86.0 167.0 L94.0 167.0 M102.0 167.0 L110.0 167.0 M118.0 167.0 L126.0 167.0 M134.0 167.0 L142.0 167.0 M150.0 167.0 L155.0 167.0" fill="none" stroke="#2A2321" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M89.0 177.0 L97.0 177.0 M105.0 177.0 L113.0 177.0 M121.0 177.0 L129.0 177.0 M137.0 177.0 L145.0 177.0 M151.0 177.0 L155.0 177.0" fill="none" stroke="#2A2321" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- Peony Pink sturdy ceramic pot rim lip -->
+  <path d="M65.0 127.0 L175.0 127.0 L172.0 144.0 L68.0 144.0 Z" fill="#F59AB3"/>
+  <!-- Small subtle Paper Cream stitch seam beneath rim left/right -->
+  <path d="M77.0 136.0 L90.0 136.0 M150.0 136.0 L163.0 136.0" fill="none" stroke="#F8F2E4" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Strategy roadmap unfolded 3-panel accordion trail map with coral route and teal flag">
+  <!-- 3-panel unfolded accordion trail map (exact shared fold seams) -->
+  <path d="M28.0 72.0 L88.0 86.0 L88.0 198.0 L28.0 184.0 Z" fill="#F8F2E4"/>
+  <path d="M88.0 86.0 L150.0 70.0 L150.0 182.0 L88.0 198.0 Z" fill="#FCD74B"/>
+  <path d="M150.0 70.0 L212.0 84.0 L212.0 196.0 L150.0 182.0 Z" fill="#97A940"/>
+  <!-- Minimal calm terrain accents inside panels 1 and 3 -->
+  <path d="M38.0 116.0 L52.0 99.0 L66.0 122.0 Z" fill="#85A7E0"/>
+  <path d="M162.0 170.0 L179.0 149.0 L199.0 178.0 Z" fill="#1E8C6E"/>
+  <!-- Subtle stitched fold highlight ticks along left crease -->
+  <path d="M88.0 96.0 L88.0 104.0 M88.0 114.0 L88.0 122.0 M88.0 168.0 L88.0 176.0" fill="none" stroke="#2A2321" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- ONE unbroken Poppy Coral dashed route path winding cleanly across all 3 folds -->
+  <path d="M51 163 C66 154, 78 136, 98 140 C120 144, 126 116, 148 118 C164 119, 170 112, 178 102" fill="none" stroke="#F05A36" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="8 7"/>
+  <!-- Starting point anchor dot -->
+  <path d="M55.9 164.3 L52.8 168.1 L48.3 167.5 L45.7 163.6 L47.8 158.7 L52.5 158.0 L55.8 161.2 Z" fill="#1E8C6E"/>
+  <path d="M53.1 163.6 L51.8 165.2 L49.9 164.9 L48.8 163.3 L49.6 161.2 L51.6 160.9 L53.0 162.2 Z" fill="#F8F2E4"/>
+  <!-- Sturdy Botanical Teal destination flag pin -->
+  <path d="M182.4 103.2 L179.6 106.5 L175.6 106.0 L173.3 102.6 L175.1 98.2 L179.3 97.6 L182.2 100.4 Z" fill="#F05A36"/>
+  <path d="M178.0 102.0 L178.0 39.0" fill="none" stroke="#2A2321" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M179.0 41.0 L213.0 51.0 L206.0 61.0 L213.0 72.0 L179.0 73.0 Z" fill="#1E8C6E"/>
+  <path d="M186.0 52.0 L198.0 55.0 M186.0 62.0 L195.0 62.0" fill="none" stroke="#F8F2E4" stroke-width="2.0" stroke-linecap="round"/>
+  <!-- Subtle espresso compass tick in panel 2 lower right -->
+  <path d="M130.0 162.0 L130.0 172.0 M125.0 167.0 L135.0 167.0" fill="none" stroke="#2A2321" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Onboarding launch patterned paper rocket">
+  <!-- Outer fins & flames (clean resting planes) -->
+  <path d="M96.0 169.0 L81.0 198.0 L101.0 189.0 L108.0 214.0 L124.0 193.0 L140.0 210.0 L146.0 185.0 L160.0 192.0 L145.0 167.0 Z" fill="#FCD74B"/>
+  <path d="M106.0 170.0 L100.0 189.0 L114.0 183.0 L118.0 200.0 L129.0 183.0 L140.0 189.0 L135.0 169.0 Z" fill="#F05A36"/>
+  <path d="M88.0 117.0 L47.0 150.0 L55.0 178.0 L90.0 160.0 Z" fill="#F59AB3"/>
+  <path d="M152.0 114.0 L193.0 145.0 L184.0 175.0 L149.0 159.0 Z" fill="#FCD74B"/>
+  <!-- Engine collar, main fuselage & patterned nosecone -->
+  <path d="M94.0 159.0 L147.0 157.0 L141.0 173.0 L99.0 174.0 Z" fill="#2A2321"/>
+  <path d="M90.0 80.0 L149.0 77.0 L158.0 114.0 L153.0 161.0 L87.0 163.0 L82.0 116.0 Z" fill="#F05A36"/>
+  <path d="M85.0 134.0 L155.0 131.0 L154.0 149.0 L86.0 152.0 Z" fill="#F8F2E4"/>
+  <path d="M119.0 26.0 L138.0 50.0 L151.0 80.0 L89.0 83.0 L100.0 51.0 Z" fill="#1E8C6E"/>
+  <!-- Clean glass porthole with paper gleam -->
+  <path d="M109.0 91.0 L130.0 90.0 L141.0 102.0 L140.0 121.0 L129.0 131.0 L108.0 130.0 L99.0 119.0 L100.0 101.0 Z" fill="#F8F2E4"/>
+  <path d="M113.0 98.0 L126.0 97.0 L133.0 105.0 L132.0 117.0 L125.0 124.0 L112.0 123.0 L106.0 116.0 L107.0 105.0 Z" fill="#85A7E0"/>
+  <path d="M112.0 102.0 L119.0 101.0 L111.0 113.0 L108.0 109.0 Z" fill="#F8F2E4"/>
+  <path d="M123.0 102.0 L127.0 102.0 L115.0 120.0 L112.0 118.0 Z" fill="#F8F2E4"/>
+  <path d="M122.5 47.5 L119.8 48.8 L117.0 48.7 L115.3 46.1 L117.2 43.9 L119.7 42.5 L122.0 44.4 Z" fill="#F8F2E4"/>
+  <path d="M110.1 65.2 L107.6 65.8 L104.9 64.8 L105.4 62.0 L107.1 60.0 L109.9 60.1 L110.6 62.8 Z" fill="#FCD74B"/>
+  <path d="M130.9 64.5 L128.1 65.0 L127.0 62.3 L128.0 60.0 L130.4 58.4 L132.3 60.5 L133.0 63.0 Z" fill="#FCD74B"/>
+  <path d="M118.8 74.2 L116.5 72.8 L116.6 70.3 L117.8 67.9 L120.4 68.6 L121.7 70.6 L121.5 73.3 Z" fill="#F59AB3"/>
+  <!-- Selective interior folk-doodle craft: striped waist band & subtle thrust lines -->
+  <path d="M96 135 L96 150 M108 134 L108 150 M120 134 L120 149 M132 133 L132 149 M144 133 L144 148" fill="none" stroke="#2A2321" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M72 195 L66 207 M171 193 L176 206" fill="none" stroke="#2A2321" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

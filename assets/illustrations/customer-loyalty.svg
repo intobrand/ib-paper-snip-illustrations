@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Customer loyalty gift box with teal ribbon and layered paper bow">
+  <!-- Layered folded paper bow on top -->
+  <path d="M115.0 84.2 L78.4 76.4 L63.2 57.3 L76.2 40.5 L101.0 53.0 L114.3 74.2 Z" fill="#FCD74B"/>
+  <path d="M118.9 84.0 L154.3 71.8 L167.0 51.0 L152.1 35.9 L129.0 51.3 L118.3 74.0 Z" fill="#FCD74B"/>
+  <path d="M112.7 80.3 L86.1 71.0 L78.2 57.4 L88.8 49.7 L107.7 64.6 Z" fill="#F05A36"/>
+  <path d="M120.7 79.9 L146.0 67.3 L152.1 52.9 L140.7 46.6 L123.7 63.6 Z" fill="#F05A36"/>
+  <path d="M105.1 69.8 L127.0 68.4 L126.1 85.5 L108.1 86.6 Z" fill="#F05A36"/>
+  <path d="M88.7 63.8 L104.1 70.9 M142.6 60.5 L128.1 69.4" fill="none" stroke="#2A2321" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Sturdy slightly tilted Peony Pink gift box body & lid -->
+  <path d="M52.5 112.1 L184.3 104.0 L186.9 196.0 L61.1 203.7 Z" fill="#F59AB3"/>
+  <path d="M56.4 149.9 L185.1 142.0 L186.0 164.0 L58.2 171.8 Z" fill="#1E8C6E"/>
+  <path d="M106.4 108.8 L130.4 107.3 L136.0 199.1 L112.1 200.6 Z" fill="#1E8C6E"/>
+  <path d="M83.2 130.2 L82.2 132.9 L79.1 134.1 L76.9 132.3 L76.8 129.0 L78.8 127.7 L82.1 127.3 Z" fill="#F8F2E4"/>
+  <path d="M162.7 125.5 L162.0 128.0 L159.0 129.3 L156.2 127.4 L156.0 124.2 L158.6 121.9 L161.7 123.1 Z" fill="#F8F2E4"/>
+  <path d="M87.5 185.0 L86.7 188.1 L83.4 189.1 L80.6 187.1 L80.5 183.8 L83.0 181.6 L85.8 182.2 Z" fill="#F8F2E4"/>
+  <path d="M165.4 180.2 L164.5 182.8 L161.5 184.3 L158.8 182.2 L158.5 179.2 L160.9 177.3 L163.9 177.9 Z" fill="#F8F2E4"/>
+  <path d="M43.1 88.6 L190.8 79.6 L191.6 109.6 L45.9 118.5 Z" fill="#F59AB3"/>
+  <path d="M53.9 118.0 L183.7 110.1" fill="none" stroke="#2A2321" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6 6" opacity="0.72"/>
+  <path d="M103.9 84.4 L129.9 82.8 L131.8 113.7 L105.8 115.3 Z" fill="#1E8C6E"/>
+  <path d="M105.1 69.8 L127.0 68.4 L126.1 85.5 L108.1 86.6 Z" fill="#F05A36"/>
+</svg>
