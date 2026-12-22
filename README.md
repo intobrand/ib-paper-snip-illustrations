@@ -1,0 +1,1 @@
+# ib-paper-snip-illustrations
