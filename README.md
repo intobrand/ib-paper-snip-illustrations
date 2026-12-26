@@ -1,29 +1,25 @@
-# Paper Snip Illustrations (`ib-paper-snip-illustrations`)
+# Paper Snip Illustrations
 
-[Preview Paper Snip Illustrations](https://intobrand.design/illustrations/paper-snip) · 50 designs · v1.4.0
+Product v1.4.0 · 50 designs · [Preview the collection](https://intobrand.design/illustrations/paper-snip) · [Download all 50 designs](https://intobrand.design/paper-snip-assets.zip)
 
-Install this skill:
+Build a 240 × 240 illustration with overlapping paper shapes. Check the edges and spacing against the included composition frame and examples.
+
+## Install the design skill
 
 ```sh
 npx skills add intobrand/ib-paper-snip-illustrations
 ```
 
-Commercial end use is allowed under the [intobrand Free Commercial License](LICENSE.txt). Do not resell or redistribute the files as a standalone asset pack.
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
 
-A pure-vector SVG brand illustration system and reusable skill package built around **hand-snipped matte cardstock collage**, **honest grounded object proportions**, **unbroken collage layering**, and **refined vintage-editorial color harmony**.
+## Check the examples
 
-## Package Contents
+Run from the Skill root. Replace examples with your own output directory to check a new design.
 
-- `SKILL.md` — Complete system specification and step-by-step authoring guide (v1.4.0)
-- `spec.json` — Machine-readable canvas, palette, and style constraints
-- `assets/manifest.json` — Structured catalog of all 50 included pure-vector SVG illustrations
-- `assets/illustrations/` — Complete 50-illustration pure-vector SVG library (`viewBox="0 0 240 240"`, transparent light-polarity) spanning AI tools, SaaS & engineering, daily office & collaboration, company growth & marketing, and finance/operations
-- `assets/canvas-frame-240px.svg` — 240x240 safe-area alignment guide
-- `examples/` — 6 foundational anchor SVGs for quick visual calibration
-- `scripts/illustration_audit.py` — Automated strict SVG validator
-
-## Quick Validation
-
-```bash
-python3 scripts/illustration_audit.py assets/illustrations --mode flat-editorial --background-mode transparent --expected-canvas 240x240 --safe-inset 20 --forbid-arcs --strict
+```sh
+python3 scripts/illustration_audit.py examples --mode flat-editorial --background-mode transparent --expected-canvas 240x240 --safe-inset 20 --forbid-arcs --strict
 ```
+
+## License
+
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.

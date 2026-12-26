@@ -1,0 +1,91 @@
+{
+  "name": "ib-paper-snip-illustrations",
+  "version": "1.4.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1110,
+      "sha256": "75825f7e900812a94ee23785f06fcd6c69a4a87b7dda8de9c819f8853f46c51f"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1141,
+      "sha256": "87ffd78b606fa576385f01c3fa35a769136fefded3944bf15681ad946523ef08"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 11859,
+      "sha256": "73e0f3ffaf9592982640e92cf65f9cf6d2a0fb7c784c9690ed470430f481c5bd"
+    },
+    {
+      "id": "resource:examples/empty-inbox.svg",
+      "path": "examples/empty-inbox.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2564,
+      "sha256": "44b74d70d88c9c37502a68df26c25ac896fe18400d7c72deb373cc329649ed2d"
+    },
+    {
+      "id": "resource:examples/notification-signal.svg",
+      "path": "examples/notification-signal.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2303,
+      "sha256": "de6fe41d8f07070f5c39f23800e8514e293319ba3b4459c8461f562394a4ea0d"
+    },
+    {
+      "id": "resource:examples/onboarding-launch.svg",
+      "path": "examples/onboarding-launch.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2383,
+      "sha256": "ce095223aa6742e6e98645c7b46172da70e09591b93a6d3364f883aa2f3b89e7"
+    },
+    {
+      "id": "resource:examples/quick-search.svg",
+      "path": "examples/quick-search.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2493,
+      "sha256": "2a22935ac3effe9dfaa904db59bafc2aab5b09ba45ee45ea2e60615226d50e42"
+    },
+    {
+      "id": "resource:examples/template-library.svg",
+      "path": "examples/template-library.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2948,
+      "sha256": "49074c76241398888aab7025945e7322b9e0116a13aece737ba5bf74f69e88f3"
+    },
+    {
+      "id": "resource:examples/version-history.svg",
+      "path": "examples/version-history.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2572,
+      "sha256": "7e8c6fde8f03451cda72bfeeebd5b5446b09556673e8ad5b531df8ce4c1e39bc"
+    },
+    {
+      "id": "resource:presets/canvas-frame-240px.svg",
+      "path": "presets/canvas-frame-240px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1272,
+      "sha256": "56adfe93c71d38cafd2b4995109f00710bee4c273362628b24de46fb00f29edc"
+    },
+    {
+      "id": "resource:scripts/illustration_audit.py",
+      "path": "scripts/illustration_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 21887,
+      "sha256": "5b9e45052a07cba4133542514a4e9bacb5ac2941ff054bc8194a03900939caab"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1245,
+      "sha256": "19ac84aafa45bdb6173f63cc2e86bb8470ace506d4a6c570e66b0d064d3b0f1a"
+    }
+  ]
+}

@@ -30,7 +30,7 @@ You are a brand illustration systems director authoring pure-vector SVG illustra
 - **Safe Live Area**: `24..216` (horizontal) and `24..216` (vertical)—keep every polygon and ink mark inside the safe margin with zero edge clipping
 - **Surface Framing**: Transparent background designed for crisp white (`#FFFFFF`) and warm paper (`#FAF6EE`) light surfaces
 - **Polarity Strategy**: Single Light Polarity—matte cardstock shapes with selective interior craft pop crisply on light surfaces without heavy uniform outer black outlines
-- **Composition Frame Guide**: Reference `assets/canvas-frame-240px.svg` for safe-area and optical alignment.
+- **Composition Frame Guide**: Reference `presets/canvas-frame-240px.svg` for safe-area and optical alignment.
 
 ## 3. Curated Vintage-Editorial Cardstock Palette
 
